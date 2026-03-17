@@ -1,0 +1,18 @@
+# Environments
+venv_yoloe/
+__pycache__/
+
+# Output
+output/
+
+# YOLOE cloned repository
+yoloe_repo/
+
+# Weights
+*.pt
+*.safetensors
+*.bin
+
+# Temp/Cache
+/tmp/
+.ipynb_checkpoints/
