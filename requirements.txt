@@ -1,0 +1,15 @@
+# File này liệt kê các thư viện cơ bản cần có. 
+# Tuy nhiên, để dự án hoạt động trơn tru với toàn bộ model phụ thuộc của YOLOE, 
+# KHUYẾN NGHỊ: Cài đặt hoàn toàn qua lệnh: `bash setup_yoloe.sh` 
+
+requests>=2.25.1
+Pillow>=9.0.0
+opencv-python-headless>=4.5.5
+setuptools<81
+wheel
+
+# Lưu ý quan trọng: 
+# Hệ thống model siêu phân giải như YOLOE (THU-MIG), CLIP (từ third_party), 
+# hay ml-mobileclip đều là các custom package đòi hỏi phải clone chính xác mã nguồn 
+# repo của tác giả để cài đặt bằng `pip install -e`.
+# Script bash của chúng tôi sẽ xử lý quy trình rườm rà đó.
